@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeni Göktürk Learning Cheat Sheet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #2C3E50;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #E74C3C;
+            padding-bottom: 20px;
+        }
+        
+        .header h1 {
+            color: #2C3E50;
+            font-size: 28px;
+            margin: 0;
+        }
+        
+        .header h2 {
+            color: #34495E;
+            font-size: 16px;
+            margin: 10px 0 0 0;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .section h3 {
+            color: #34495E;
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #ECF0F1;
+            border-radius: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        
+        th {
+            background-color: #7F8C8D;
+            color: white;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        td {
+            padding: 8px;
+            text-align: center;
+            border: 1px solid #BDC3C7;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #F8F9FA;
+        }
+        
+        .gokturk-rune {
+            font-size: 18px;
+            color: #E74C3C;
+            font-weight: bold;
+        }
+        
+        .unicode-code {
+            font-size: 12px;
+            color: #95A5A6;
+            font-family: monospace;
+        }
+        
+        .shortcuts-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .shortcuts-table {
+            width: 100%;
+        }
+        
+        .shortcuts-table th {
+            background-color: #34495E;
+            font-size: 12px;
+        }
+        
+        .shortcuts-table td {
+            font-size: 11px;
+        }
+        
+        .sample-sentences {
+            background-color: #F8F9FA;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #E74C3C;
+        }
+        
+        .sample-sentences h4 {
+            margin: 0 0 15px 0;
+            color: #2C3E50;
+        }
+        
+        .sample-pair {
+            margin-bottom: 15px;
+        }
+        
+        .sample-pair strong {
+            color: #34495E;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #BDC3C7;
+            text-align: center;
+            color: #7F8C8D;
+            font-size: 12px;
+        }
+        
+        .qr-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #F8F9FA;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        .qr-info {
+            flex: 1;
+        }
+        
+        .qr-placeholder {
+            width: 120px;
+            height: 120px;
+            background-color: #BDC3C7;
+            border: 2px dashed #7F8C8D;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7F8C8D;
+            font-size: 12px;
+            text-align: center;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>YENİ GÖKTÜRK WRITING SYSTEM</h1>
+            <h2>Quick Reference Guide | Version 1.0</h2>
+        </div>
+
+        <div class="section">
+            <h3>LATIN → YENİ GÖKTÜRK MAPPING</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Latin</th>
+                        <th>Göktürk</th>
+                        <th>Unicode</th>
+                        <th>Latin</th>
+                        <th>Göktürk</th>
+                        <th>Unicode</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>a</td>
+                        <td class="gokturk-rune">𐰀</td>
+                        <td class="unicode-code">U+10C00</td>
+                        <td>ı</td>
+                        <td class="gokturk-rune">𐰁</td>
+                        <td class="unicode-code">U+10C01</td>
+                    </tr>
+                    <tr>
+                        <td>e</td>
+                        <td class="gokturk-rune">𐰀̄</td>
+                        <td class="unicode-code">+0304</td>
+                        <td>i</td>
+                        <td class="gokturk-rune">𐰁𐰴̇</td>
+                        <td class="unicode-code">+0307</td>
+                    </tr>
+                    <tr>
+                        <td>o</td>
+                        <td class="gokturk-rune">𐰃</td>
+                        <td class="unicode-code">U+10C03</td>
+                        <td>ö</td>
+                        <td class="gokturk-rune">𐰃̈</td>
+                        <td class="unicode-code">+0308</td>
+                    </tr>
+                    <tr>
+                        <td>u</td>
+                        <td class="gokturk-rune">𐰄</td>
+                        <td class="unicode-code">U+10C04</td>
+                        <td>ü</td>
+                        <td class="gokturk-rune">𐰄̈</td>
+                        <td class="unicode-code">+0308</td>
+                    </tr>
+                    <tr>
+                        <td>b</td>
+                        <td class="gokturk-rune">𐰂</td>
+                        <td class="unicode-code">U+10C02</td>
+                        <td>p</td>
+                        <td class="gokturk-rune">𐰂𐰴̇</td>
+                        <td class="unicode-code">+0307</td>
+                    </tr>
+                    <tr>
+                        <td>c</td>
+                        <td class="gokturk-rune">𐰲̄</td>
+                        <td class="unicode-code">+0304</td>
+                        <td>ç</td>
+                        <td class="gokturk-rune">𐰲</td>
+                        <td class="unicode-code">U+10C32</td>
+                    </tr>
+                    <tr>
+                        <td>d</td>
+                        <td class="gokturk-rune">𐰓̱</td>
+                        <td class="unicode-code">+0331</td>
+                        <td>t</td>
+                        <td class="gokturk-rune">𐰓</td>
+                        <td class="unicode-code">U+10C13</td>
+                    </tr>
+                    <tr>
+                        <td>f</td>
+                        <td class="gokturk-rune">𐰴̇</td>
+                        <td class="unicode-code">U+10C34+0307</td>
+                        <td>g</td>
+                        <td class="gokturk-rune">𐰆</td>
+                        <td class="unicode-code">U+10C06</td>
+                    </tr>
+                    <tr>
+                        <td>ğ</td>
+                        <td class="gokturk-rune">𐰆̄</td>
+                        <td class="unicode-code">+0304</td>
+                        <td>h</td>
+                        <td class="gokturk-rune"></td>
+                        <td class="unicode-code">U+10C34</td>
+                    </tr>
+                    <tr>
+                        <td>j</td>
+                        <td class="gokturk-rune">̈</td>
+                        <td class="unicode-code">U+10C16+0308</td>
+                        <td>k</td>
+                        <td class="gokturk-rune">𐰚</td>
+                        <td class="unicode-code">U+10C1A</td>
+                    </tr>
+                    <tr>
+                        <td>l</td>
+                        <td class="gokturk-rune">𐰋</td>
+                        <td class="unicode-code">U+10C0B</td>
+                        <td>m</td>
+                        <td class="gokturk-rune">𐰢</td>
+                        <td class="unicode-code">U+10C22</td>
+                    </tr>
+                    <tr>
+                        <td>n</td>
+                        <td class="gokturk-rune">𐰣</td>
+                        <td class="unicode-code">U+10C23</td>
+                        <td>r</td>
+                        <td class="gokturk-rune">𐰼</td>
+                        <td class="unicode-code">U+10C3C</td>
+                    </tr>
+                    <tr>
+                        <td>s</td>
+                        <td class="gokturk-rune">𐰽</td>
+                        <td class="unicode-code">U+10C3D</td>
+                        <td>ş</td>
+                        <td class="gokturk-rune">𐰽𐰴̇</td>
+                        <td class="unicode-code">+0307</td>
+                    </tr>
+                    <tr>
+                        <td>v</td>
+                        <td class="gokturk-rune">𐰴̇</td>
+                        <td class="unicode-code">U+10C16+0307</td>
+                        <td>y</td>
+                        <td class="gokturk-rune">𐰖</td>
+                        <td class="unicode-code">U+10C16</td>
+                    </tr>
+                    <tr>
+                        <td>z</td>
+                        <td class="gokturk-rune">̱</td>
+                        <td class="unicode-code">U+10C16+0332</td>
+                        <td>w</td>
+                        <td class="gokturk-rune"></td>
+                        <td class="unicode-code">U+10C16+0304</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>DIACRITICS:</strong> 𐰴̇ (dot)  ̄ (macron)  ̈ (diaeresis)  ̱ (macron below)</p>
+        </div>
+
+        <div class="section">
+            <h3>KEYBOARD SHORTCUTS</h3>
+            <div class="shortcuts-grid">
+                <div>
+                    <h4>Single Key Diacritics</h4>
+                    <table class="shortcuts-table">
+                        <thead>
+                            <tr>
+                                <th>Key</th>
+                                <th>Result</th>
+                                <th>Key</th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>a</td><td class="gokturk-rune">𐰀</td><td>e</td><td class="gokturk-rune">𐰀̄</td></tr>
+                            <tr><td>ı</td><td class="gokturk-rune">𐰁</td><td>i</td><td class="gokturk-rune">𐰁𐰴̇</td></tr>
+                            <tr><td>o</td><td class="gokturk-rune">𐰃</td><td>ö</td><td class="gokturk-rune">𐰃̈</td></tr>
+                            <tr><td>u</td><td class="gokturk-rune">𐰄</td><td>ü</td><td class="gokturk-rune">𐰄̈</td></tr>
+                            <tr><td>b</td><td class="gokturk-rune">𐰂</td><td>p</td><td class="gokturk-rune">𐰂𐰴̇</td></tr>
+                            <tr><td>s</td><td class="gokturk-rune">𐰽</td><td>ş</td><td class="gokturk-rune">𐰽𐰴̇</td></tr>
+                            <tr><td>g</td><td class="gokturk-rune">𐰆</td><td>ğ</td><td class="gokturk-rune">𐰆̄</td></tr>
+                            <tr><td>c</td><td class="gokturk-rune">𐰲̄</td><td>ç</td><td class="gokturk-rune">𐰲</td></tr>
+                            <tr><td>d</td><td class="gokturk-rune">𐰓̱</td><td>t</td><td class="gokturk-rune">𐰓</td></tr>
+                            <tr><td>f</td><td class="gokturk-rune">𐰴̇</td><td>h</td><td class="gokturk-rune"></td></tr>
+                            <tr><td>j</td><td class="gokturk-rune">̈</td><td>v</td><td class="gokturk-rune">𐰴̇</td></tr>
+                            <tr><td>z</td><td class="gokturk-rune">̱</td><td>w</td><td class="gokturk-rune"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h4>Common Word Shortcuts</h4>
+                    <table class="shortcuts-table">
+                        <thead>
+                            <tr>
+                                <th>Shortcut</th>
+                                <th>Word</th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Ctrl+G</td><td>göktürk</td><td class="gokturk-rune">𐰆𐰃̈𐰚𐰓𐰄̈𐰼𐰚</td></tr>
+                            <tr><td>Ctrl+Y</td><td>yeni</td><td class="gokturk-rune">𐰖𐰀̄𐰣𐰁𐰴̇</td></tr>
+                            <tr><td>Ctrl+T</td><td>türk</td><td class="gokturk-rune">𐰓𐰄̈𐰼𐰚</td></tr>
+                            <tr><td>Ctrl+M</td><td>merhaba</td><td class="gokturk-rune">𐰢𐰀̄𐰼𐰀𐰂𐰀</td></tr>
+                            <tr><td>Ctrl+D</td><td>dünya</td><td class="gokturk-rune">𐰓̱𐰄̈𐰣𐰖𐰀</td></tr>
+                            <tr><td>Ctrl+S</td><td>selam</td><td class="gokturk-rune">𐰽𐰀̄𐰋𐰀𐰢</td></tr>
+                        </tbody>
+                    </table>
+                    <p><strong>Direct Diacritics:</strong> Alt+E → ̄  Alt+I → 𐰴̇  Alt+O → ̈  Alt+D → ̱</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>SAMPLE SENTENCES</h3>
+            <div class="sample-sentences">
+                <div class="sample-pair">
+                    <strong>Latin:</strong> Merhaba dünya! Bu bir örnek metindir.<br>
+                    <strong>Göktürk:</strong> <span class="gokturk-rune">𐰢𐰀̄𐰼𐰀𐰂𐰀 𐰓̱𐰄̈𐰣𐰖𐰀! 𐰂𐰄 𐰂𐰁𐰴̇𐰼 𐰃̈𐰼𐰣𐰀̄𐰚 𐰢𐰀̄𐰓𐰁𐰴̇𐰣𐰓̱𐰁𐰴̇𐰼.</span>
+                </div>
+                <div class="sample-pair">
+                    <strong>Latin:</strong> Yeni göktürk yazısı ile yazıyoruz.<br>
+                    <strong>Göktürk:</strong> <span class="gokturk-rune">𐰖𐰀̄𐰣𐰁𐰴̇ 𐰆𐰃̈𐰚𐰓𐰄̈𐰼𐰚 𐰖𐰀̱𐰁𐰽𐰁 𐰁𐰴̇𐰋𐰀 𐰖𐰀̱𐰁𐰖𐰆𐰼𐰆̱.</span>
+                </div>
+                <div class="sample-pair">
+                    <strong>Latin:</strong> Vatan sevgisi ile dolu kalpler.<br>
+                    <strong>Göktürk:</strong> <span class="gokturk-rune">𐰴̇𐰀𐰓𐰀𐰣 𐰽𐰀̄𐰴̇𐰆𐰁𐰴̇𐰽𐰁𐰴̇ 𐰁𐰴̇𐰋𐰀 𐰓𐰆𐰋𐰆 𐰚𐰀𐰋𐰂𐰼𐰀𐰼.</span>
+                </div>
+                <div class="sample-pair">
+                    <strong>Latin:</strong> Zaman zaman eski yazıları okuruz.<br>
+                    <strong>Göktürk:</strong> <span class="gokturk-rune">̱𐰀𐰢𐰀𐰣 ̱𐰀𐰢𐰀𐰣 𐰀𐰽𐰚𐰁𐰴̇ 𐰖𐰀̱𐰁𐰽𐰁𐰼𐰁 𐰆𐰚𐰆𐰼𐰆̱.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="qr-section">
+            <div class="qr-info">
+                <h4>SCAN FOR KEYBOARD PACKAGE</h4>
+                <p><strong>Repository:</strong> https://github.com/example/yeni-gokturk</p>
+                <p><strong>Contact:</strong> contact@example.com</p>
+                <p><strong>Documentation:</strong> Complete keyboard layouts</p>
+                <p><strong>License:</strong> Open Font License</p>
+            </div>
+            <div class="qr-placeholder">
+                QR Code<br>Placeholder<br>(64×64mm)
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 Yeni Göktürk Project</p>
+            <p>This cheat sheet provides quick reference for the Yeni Göktürk writing system.</p>
+        </div>
+    </div>
+</body>
+</html> 

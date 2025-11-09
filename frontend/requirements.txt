@@ -1,0 +1,15 @@
+# Frontend Server Requirements for Yeni Göktürk Writing System
+# Install with: pip install -r requirements.txt
+
+# Web framework
+Flask>=2.3.0
+
+# Additional dependencies for enhanced features
+# (Optional - for production deployment)
+# gunicorn>=21.0.0
+# python-dotenv>=1.0.0
+
+# Development dependencies
+# (Optional - for development)
+# flask-cors>=4.0.0
+# flask-compress>=1.14.0 

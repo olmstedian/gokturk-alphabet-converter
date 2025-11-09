@@ -1,0 +1,410 @@
+{
+  "keyboard": {
+    "name": "Yeni Göktürk Mobile",
+    "version": "1.0",
+    "language": "tr",
+    "platform": "mobile",
+    "layout_type": "qwerty",
+    "description": "Mobile keyboard layout for Yeni Göktürk with single-key diacritics"
+  },
+  
+  "unicode": {
+    "combining": {
+      "dot": "\\u0307",
+      "diaeresis": "\\u0308",
+      "macron": "\\u0304",
+      "macron_below": "\\u0331"
+    },
+    "pua": {
+      "f": "\\uE001",
+      "h": "\\uE002",
+      "j": "\\uE003",
+      "v": "\\uE004",
+      "z": "\\uE005",
+      "w": "\\uE006"
+    },
+    "runes": {
+      "a": "\\u10C00",
+      "e": "\\u10C00",
+      "ı": "\\u10C01",
+      "i": "\\u10C01",
+      "o": "\\u10C03",
+      "ö": "\\u10C03",
+      "u": "\\u10C04",
+      "ü": "\\u10C04",
+      "b": "\\u10C02",
+      "p": "\\u10C02",
+      "c": "\\u10C32",
+      "ç": "\\u10C32",
+      "d": "\\u10C13",
+      "t": "\\u10C13",
+      "f": "\\uE001",
+      "g": "\\u10C06",
+      "ğ": "\\u10C06",
+      "h": "\\uE002",
+      "j": "\\uE003",
+      "k": "\\u10C1A",
+      "l": "\\u10C0B",
+      "m": "\\u10C22",
+      "n": "\\u10C23",
+      "r": "\\u10C3C",
+      "s": "\\u10C3D",
+      "ş": "\\u10C3D",
+      "v": "\\uE004",
+      "y": "\\u10C16",
+      "z": "\\uE005",
+      "w": "\\uE006",
+      "x": "\\u10C3D",
+      "q": "\\u10C06"
+    }
+  },
+  
+  "key_mappings": {
+    "vowels": {
+      "a": "𐰀",
+      "e": "𐰀\\u0304",
+      "ı": "𐰁",
+      "i": "𐰁\\u0307",
+      "o": "𐰃",
+      "ö": "𐰃\\u0308",
+      "u": "𐰄",
+      "ü": "𐰄\\u0308"
+    },
+    "consonants": {
+      "b": "𐰂",
+      "p": "𐰂\\u0307",
+      "c": "𐰲\\u0304",
+      "ç": "𐰲",
+      "d": "𐰓\\u0331",
+      "f": "\\uE001\\u0307",
+      "g": "𐰆",
+      "ğ": "𐰆\\u0304",
+      "h": "\\uE002",
+      "j": "\\uE003\\u0308",
+      "k": "𐰚",
+      "l": "𐰋",
+      "m": "𐰢",
+      "n": "𐰣",
+      "r": "𐰼",
+      "s": "𐰽",
+      "ş": "𐰽\\u0307",
+      "t": "𐰓",
+      "v": "\\uE004\\u0307",
+      "y": "𐰖",
+      "z": "\\uE005\\u0331",
+      "w": "\\uE006\\u0304",
+      "x": "𐰽\\u0304",
+      "q": "𐰆\\u0331"
+    },
+    "numbers": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9"
+    },
+    "punctuation": {
+      "space": " ",
+      "period": ".",
+      "comma": ",",
+      "exclamation": "!",
+      "question": "?",
+      "semicolon": ";",
+      "colon": ":",
+      "quote": "\"",
+      "apostrophe": "'",
+      "parentheses": "()",
+      "brackets": "[]",
+      "braces": "{}",
+      "slash": "/",
+      "backslash": "\\\\",
+      "pipe": "|",
+      "at": "@",
+      "hash": "#",
+      "dollar": "$",
+      "percent": "%",
+      "caret": "^",
+      "ampersand": "&",
+      "asterisk": "*",
+      "plus": "+",
+      "equals": "=",
+      "minus": "-",
+      "underscore": "_",
+      "tilde": "~",
+      "backtick": "`"
+    }
+  },
+  
+  "mobile_features": {
+    "long_press": {
+      "a": {
+        "primary": "a",
+        "secondary": "e",
+        "tertiary": "ä"
+      },
+      "i": {
+        "primary": "ı",
+        "secondary": "i",
+        "tertiary": "ï"
+      },
+      "o": {
+        "primary": "o",
+        "secondary": "ö",
+        "tertiary": "õ"
+      },
+      "u": {
+        "primary": "u",
+        "secondary": "ü",
+        "tertiary": "ù"
+      },
+      "s": {
+        "primary": "s",
+        "secondary": "ş",
+        "tertiary": "ß"
+      },
+      "c": {
+        "primary": "c",
+        "secondary": "ç",
+        "tertiary": "ć"
+      },
+      "g": {
+        "primary": "g",
+        "secondary": "ğ",
+        "tertiary": "ĝ"
+      }
+    },
+    "swipe_gestures": {
+      "swipe_up": {
+        "a": "e",
+        "ı": "i",
+        "o": "ö",
+        "u": "ü"
+      },
+      "swipe_down": {
+        "e": "a",
+        "i": "ı",
+        "ö": "o",
+        "ü": "u"
+      },
+      "swipe_left": {
+        "s": "ş",
+        "c": "ç",
+        "g": "ğ"
+      },
+      "swipe_right": {
+        "ş": "s",
+        "ç": "c",
+        "ğ": "g"
+      }
+    },
+    "predictive_text": {
+      "enabled": true,
+      "dictionary": "turkish",
+      "auto_correction": true,
+      "suggestions": [
+        "merhaba",
+        "dünya",
+        "göktürk",
+        "yeni",
+        "türk",
+        "selam",
+        "nasılsın",
+        "teşekkürler"
+      ]
+    },
+    "auto_completion": {
+      "merh": "merhaba",
+      "düny": "dünya",
+      "gökt": "göktürk",
+      "yen": "yeni",
+      "tür": "türk",
+      "sel": "selam",
+      "nas": "nasılsın",
+      "teş": "teşekkürler"
+    }
+  },
+  
+  "layout": {
+    "default_layer": "main",
+    "layers": {
+      "main": {
+        "description": "Main Yeni Göktürk mobile layout",
+        "keys": {
+          "first_row": {
+            "q": "q",
+            "w": "w",
+            "e": "e",
+            "r": "r",
+            "t": "t",
+            "y": "y",
+            "u": "u",
+            "ı": "ı",
+            "o": "o",
+            "ö": "ö",
+            "p": "p",
+            "ğ": "ğ",
+            "ü": "ü"
+          },
+          "second_row": {
+            "a": "a",
+            "s": "s",
+            "d": "d",
+            "f": "f",
+            "g": "g",
+            "h": "h",
+            "j": "j",
+            "k": "k",
+            "l": "l",
+            "ş": "ş",
+            "i": "i"
+          },
+          "third_row": {
+            "z": "z",
+            "x": "x",
+            "c": "c",
+            "v": "v",
+            "b": "b",
+            "n": "n",
+            "m": "m",
+            "ç": "ç"
+          },
+          "numbers_row": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "0": "0"
+          }
+        }
+      },
+      "symbols": {
+        "description": "Symbols layer",
+        "keys": {
+          "first_row": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "0": "0"
+          },
+          "second_row": {
+            "-": "-",
+            "/": "/",
+            ":": ":",
+            ";": ";",
+            "(": "(",
+            ")": ")",
+            "€": "€",
+            "&": "&",
+            "@": "@",
+            "\"": "\""
+          },
+          "third_row": {
+            "?": "?",
+            "!": "!",
+            "'": "'",
+            ",": ",",
+            ".": ".",
+            "_": "_",
+            "#": "#",
+            "+": "+",
+            "%": "%",
+            "=": "="
+          }
+        }
+      },
+      "diacritics": {
+        "description": "Diacritics layer",
+        "keys": {
+          "first_row": {
+            "macron": "\\u0304",
+            "dot": "\\u0307",
+            "diaeresis": "\\u0308",
+            "macron_below": "\\u0331"
+          },
+          "second_row": {
+            "acute": "\\u0301",
+            "grave": "\\u0300",
+            "circumflex": "\\u0302",
+            "tilde": "\\u0303"
+          }
+        }
+      }
+    }
+  },
+  
+  "installation": {
+    "platform": "mobile",
+    "methods": {
+      "android": {
+        "method": "Gboard",
+        "instructions": [
+          "Open Gboard settings",
+          "Add new keyboard",
+          "Select Yeni Göktürk",
+          "Enable the keyboard"
+        ]
+      },
+      "ios": {
+        "method": "iOS Keyboard",
+        "instructions": [
+          "Go to Settings > General > Keyboard",
+          "Add New Keyboard",
+          "Select Yeni Göktürk",
+          "Enable the keyboard"
+        ]
+      }
+    }
+  },
+  
+  "usage": {
+    "basic": [
+      "Type Latin Turkish letters normally",
+      "Diacritics are inserted automatically",
+      "Long press for alternative characters",
+      "Swipe gestures for quick access"
+    ],
+    "advanced": [
+      "Use predictive text for common words",
+      "Auto-completion with suggestions",
+      "Gesture typing support",
+      "Voice input compatibility"
+    ],
+    "troubleshooting": [
+      "Ensure Unicode support is enabled",
+      "Check font support for PUA characters",
+      "Verify keyboard is properly installed",
+      "Restart device if needed"
+    ]
+  },
+  
+  "accessibility": {
+    "screen_reader": true,
+    "high_contrast": true,
+    "large_text": true,
+    "voice_control": true,
+    "switch_access": true
+  },
+  
+  "performance": {
+    "typing_speed": "optimized",
+    "memory_usage": "minimal",
+    "battery_impact": "low",
+    "network_requirements": "none"
+  }
+} 

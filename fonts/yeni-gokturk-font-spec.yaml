@@ -1,0 +1,358 @@
+# Yeni Göktürk Font Family Specification
+# Complete font family design with Regular, Bold, Italic, and Mono styles
+# Version: 1.0
+# Author: Cüneyt
+# License: OFL (Open Font License)
+
+font_family:
+  name: "Yeni Göktürk"
+  version: "1.0"
+  designer: "Cüneyt"
+  license: "OFL"
+  copyright: "© 2024 Cüneyt. Licensed under OFL."
+  description: "Complete font family for Yeni Göktürk writing system"
+
+# Font Styles
+styles:
+  regular:
+    name: "YeniGokturk-Regular"
+    weight: 400
+    style: "normal"
+    description: "Regular weight for normal text"
+    
+  bold:
+    name: "YeniGokturk-Bold"
+    weight: 700
+    style: "normal"
+    description: "Bold weight for emphasis"
+    
+  italic:
+    name: "YeniGokturk-Italic"
+    weight: 400
+    style: "italic"
+    description: "Italic style for emphasis and quotes"
+    
+  mono:
+    name: "YeniGokturkMono-Regular"
+    weight: 400
+    style: "normal"
+    spacing: "monospace"
+    description: "Monospace for code and technical text"
+
+# Unicode Ranges
+unicode_ranges:
+  # Standard Göktürk runes
+  gokturk:
+    start: "U+10C00"
+    end: "U+10C4F"
+    description: "Old Turkic runes"
+    
+  # Private Use Area for differentiated glyphs
+  pua:
+    start: "U+E000"
+    end: "U+E0FF"
+    description: "Yeni Göktürk PUA extensions"
+    
+  # Combining diacritics
+  combining:
+    - "U+0307"  # COMBINING DOT ABOVE
+    - "U+0308"  # COMBINING DIAERESIS
+    - "U+0304"  # COMBINING MACRON
+    - "U+0331"  # COMBINING MACRON BELOW
+    - "U+0332"  # COMBINING LOW LINE
+
+# Glyph Specifications
+glyphs:
+  # Base runes (standard Göktürk)
+  base_runes:
+    a: "U+10C00"  # 𐰀
+    e: "U+10C00"  # Same as 'a' with macron
+    ı: "U+10C01"  # 𐰁
+    i: "U+10C01"  # Same as 'ı' with dot
+    o: "U+10C03"  # 𐰃
+    ö: "U+10C03"  # Same as 'o' with diaeresis
+    u: "U+10C04"  # 𐰄
+    ü: "U+10C04"  # Same as 'u' with diaeresis
+    b: "U+10C02"  # 𐰂
+    p: "U+10C02"  # Same as 'b' with dot
+    c: "U+10C32"  # 𐰲
+    ç: "U+10C32"  # Base ç
+    d: "U+10C13"  # 𐰓
+    t: "U+10C13"  # Same as 'd'
+    g: "U+10C06"  # 𐰆
+    ğ: "U+10C06"  # Same as 'g' with macron
+    k: "U+10C1A"  # 𐰚
+    l: "U+10C0B"  # 𐰋
+    m: "U+10C22"  # 𐰢
+    n: "U+10C23"  # 𐰣
+    r: "U+10C3C"  # 𐰼
+    s: "U+10C3D"  # 𐰽
+    ş: "U+10C3D"  # Same as 's' with dot
+    y: "U+10C16"  # 𐰖
+    w: "U+E006"   # PUA W
+    x: "U+10C3D"  # Same as 's' with macron
+    q: "U+10C06"  # Same as 'g' with macron below
+    
+  # PUA characters for differentiation
+  pua_runes:
+    f: "U+E001"   # PUA F base
+    h: "U+E002"   # PUA H base
+    j: "U+E003"   # PUA J base
+    v: "U+E004"   # PUA V base
+    z: "U+E005"   # PUA Z base
+    w: "U+E006"   # PUA W base
+
+# OpenType Features
+opentype_features:
+  # Required for diacritic alignment
+  diacritic_alignment:
+    - "mark"      # Mark positioning
+    - "mkmk"      # Mark to mark positioning
+    - "kern"      # Kerning
+    - "liga"      # Ligatures
+    
+  # Language-specific features
+  language_specific:
+    - "locl"      # Localized forms
+    - "rlig"      # Required ligatures
+    - "calt"      # Contextual alternates
+    
+  # Advanced typography
+  advanced:
+    - "swsh"      # Stylistic swashes
+    - "salt"      # Stylistic alternates
+    - "ornm"      # Ornaments
+    - "hist"      # Historical forms
+    
+  # PUA support
+  pua_support:
+    - "pua"       # Private Use Area
+    - "ss01"      # Stylistic Set 1
+    - "ss02"      # Stylistic Set 2
+
+# Font Metrics
+metrics:
+  # Regular style
+  regular:
+    units_per_em: 1000
+    ascender: 800
+    descender: -200
+    x_height: 500
+    cap_height: 700
+    baseline: 0
+    
+  # Bold style
+  bold:
+    units_per_em: 1000
+    ascender: 800
+    descender: -200
+    x_height: 500
+    cap_height: 700
+    baseline: 0
+    stroke_weight: "bold"
+    
+  # Italic style
+  italic:
+    units_per_em: 1000
+    ascender: 800
+    descender: -200
+    x_height: 500
+    cap_height: 700
+    baseline: 0
+    italic_angle: -12
+    
+  # Mono style
+  mono:
+    units_per_em: 1000
+    ascender: 800
+    descender: -200
+    x_height: 500
+    cap_height: 700
+    baseline: 0
+    character_width: 600
+
+# Diacritic Positioning
+diacritic_positioning:
+  # Combining marks positioning
+  combining_marks:
+    dot_above:
+      x_offset: 0
+      y_offset: 200
+      anchor: "top"
+      
+    diaeresis:
+      x_offset: 0
+      y_offset: 180
+      anchor: "top"
+      
+    macron:
+      x_offset: 0
+      y_offset: 150
+      anchor: "top"
+      
+    macron_below:
+      x_offset: 0
+      y_offset: -50
+      anchor: "bottom"
+      
+    low_line:
+      x_offset: 0
+      y_offset: -80
+      anchor: "bottom"
+      
+  # Mark positioning rules
+  mark_positioning:
+    - "Mark positioning for combining diacritics"
+    - "Automatic alignment with base characters"
+    - "Context-sensitive positioning"
+    - "Fallback positioning for unsupported combinations"
+
+# Font Creation Steps
+creation_steps:
+  # Step 1: FontForge Setup
+  fontforge_setup:
+    - "Install FontForge (latest version)"
+    - "Create new font project"
+    - "Set font metrics and properties"
+    - "Configure Unicode ranges"
+    
+  # Step 2: Glyph Design
+  glyph_design:
+    - "Design base Göktürk runes"
+    - "Create PUA glyphs for differentiation"
+    - "Design combining diacritics"
+    - "Create ligatures and contextual forms"
+    
+  # Step 3: OpenType Features
+  opentype_implementation:
+    - "Implement mark positioning features"
+    - "Add kerning pairs"
+    - "Create ligature substitutions"
+    - "Configure contextual alternates"
+    
+  # Step 4: Style Variations
+  style_variations:
+    regular:
+      - "Design regular weight glyphs"
+      - "Set standard stroke weights"
+      - "Configure spacing and kerning"
+      
+    bold:
+      - "Increase stroke weights by 30%"
+      - "Adjust spacing for heavier weight"
+      - "Maintain readability"
+      
+    italic:
+      - "Apply 12-degree slant"
+      - "Adjust character shapes for italic"
+      - "Maintain diacritic alignment"
+      
+    mono:
+      - "Set fixed character width"
+      - "Adjust spacing for monospace"
+      - "Ensure equal character spacing"
+    
+  # Step 5: Testing and Validation
+  testing:
+    - "Test diacritic alignment"
+    - "Validate OpenType features"
+    - "Check cross-platform compatibility"
+    - "Verify Unicode compliance"
+    
+  # Step 6: Export and Distribution
+  export:
+    - "Generate TTF/OTF files"
+    - "Create web fonts (WOFF2)"
+    - "Package for distribution"
+    - "Create installation instructions"
+
+# GlyphCooker Integration
+glyphcooker_integration:
+  # GlyphCooker workflow
+  workflow:
+    - "Import base Göktürk glyphs"
+    - "Create PUA glyph variations"
+    - "Design combining diacritics"
+    - "Set up OpenType features"
+    - "Generate font files"
+    
+  # GlyphCooker features
+  features:
+    - "Vector-based glyph editing"
+    - "OpenType feature editor"
+    - "Kerning and spacing tools"
+    - "Font validation"
+    - "Export to multiple formats"
+
+# Font Validation
+validation:
+  # Unicode compliance
+  unicode_compliance:
+    - "Verify all required Unicode ranges"
+    - "Test combining character support"
+    - "Validate PUA usage"
+    - "Check character encoding"
+    
+  # OpenType feature testing
+  opentype_testing:
+    - "Test mark positioning features"
+    - "Verify ligature substitutions"
+    - "Check contextual alternates"
+    - "Validate kerning pairs"
+    
+  # Cross-platform testing
+  cross_platform:
+    - "Test on Windows"
+    - "Test on macOS"
+    - "Test on Linux"
+    - "Test on mobile devices"
+    
+  # Web font testing
+  web_font_testing:
+    - "Test WOFF2 compression"
+    - "Verify browser compatibility"
+    - "Check loading performance"
+    - "Validate CSS font-face"
+
+# Distribution
+distribution:
+  # File formats
+  formats:
+    - "TTF (TrueType)"
+    - "OTF (OpenType)"
+    - "WOFF2 (Web Open Font Format 2)"
+    - "EOT (Embedded OpenType)"
+    
+  # Package contents
+  package:
+    - "Font files (TTF/OTF)"
+    - "Web fonts (WOFF2)"
+    - "Documentation"
+    - "License file"
+    - "Installation guide"
+    - "Sample text files"
+    
+  # Installation instructions
+  installation:
+    desktop:
+      - "Download font files"
+      - "Install via system font manager"
+      - "Restart applications"
+      - "Select font in applications"
+      
+    web:
+      - "Upload WOFF2 files to server"
+      - "Add @font-face declarations"
+      - "Include in CSS"
+      - "Test across browsers"
+
+# License Information
+license:
+  name: "Open Font License (OFL)"
+  version: "1.1"
+  url: "https://scripts.sil.org/OFL"
+  description: "Free for commercial and non-commercial use"
+  requirements:
+    - "Include license file with font"
+    - "Credit original designer"
+    - "No warranty provided" 

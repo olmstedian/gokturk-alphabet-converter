@@ -1,0 +1,15 @@
+# Requirements for Yeni Göktürk Learning Cheat Sheet Generator
+# Install with: pip install -r docs/requirements-cheatsheet.txt
+
+# QR Code generation
+qrcode>=7.4.2
+
+# Image processing for QR code
+Pillow>=10.0.0
+
+# PDF generation
+reportlab>=4.0.0
+
+# Additional dependencies for enhanced PDF features
+# (Optional - for better font support and advanced features)
+# reportlab[fonts]>=4.0.0 

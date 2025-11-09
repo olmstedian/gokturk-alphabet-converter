@@ -1,0 +1,182 @@
+c Yeni Göktürk Keyboard Layout
+c Single-key diacritic insertion for Turkish runes
+c Version: 1.0
+c Author: Cüneyt
+c License: MIT
+
+c Keyman Keyboard for Yeni Göktürk
+store(&VERSION) '10.0'
+store(&TARGETS) 'any'
+store(&NAME) 'Yeni Göktürk'
+store(&COPYRIGHT) '© 2024 Cüneyt'
+store(&KEYBOARDVERSION) '1.0'
+store(&LANGUAGES) 'tr'
+store(&LANGUAGE) 'tr'
+store(&TARGETS) 'any'
+store(&PLATFORM) 'any'
+store(&BASELAYOUT) 'tr'
+store(&LAYOUTFILE) 'yeni-gokturk.kvk'
+
+c Store definitions for combining characters
+store(&COMB_DOT) U+0307
+store(&COMB_DIA) U+0308
+store(&COMB_MACRON) U+0304
+store(&COMB_MACRON_B) U+0331
+
+c Store PUA characters
+store(&PUA_F) U+E001
+store(&PUA_H) U+E002
+store(&PUA_J) U+E003
+store(&PUA_V) U+E004
+store(&PUA_Z) U+E005
+store(&PUA_W) U+E006
+
+c Store base runes
+store(&RUNE_A) U+10C00
+store(&RUNE_E) U+10C00
+store(&RUNE_I) U+10C01
+store(&RUNE_O) U+10C03
+store(&RUNE_U) U+10C04
+store(&RUNE_B) U+10C02
+store(&RUNE_C) U+10C32
+store(&RUNE_D) U+10C13
+store(&RUNE_G) U+10C06
+store(&RUNE_K) U+10C1A
+store(&RUNE_L) U+10C0B
+store(&RUNE_M) U+10C22
+store(&RUNE_N) U+10C23
+store(&RUNE_R) U+10C3C
+store(&RUNE_S) U+10C3D
+store(&RUNE_T) U+10C13
+store(&RUNE_Y) U+10C16
+
+c Group for main rules
+group 'main' using keys
+
+c Single-key diacritic insertion rules
+c Vowels with automatic diacritics
+'a' > &RUNE_A
+'e' > &RUNE_A &COMB_MACRON
+'ı' > &RUNE_I
+'i' > &RUNE_I &COMB_DOT
+'o' > &RUNE_O
+'ö' > &RUNE_O &COMB_DIA
+'u' > &RUNE_U
+'ü' > &RUNE_U &COMB_DIA
+
+c Consonants with differentiated bases
+'b' > &RUNE_B
+'p' > &RUNE_B &COMB_DOT
+'c' > &RUNE_C &COMB_MACRON
+'ç' > &RUNE_C
+'d' > &RUNE_D &COMB_MACRON_B
+'f' > &PUA_F &COMB_DOT
+'g' > &RUNE_G
+'ğ' > &RUNE_G &COMB_MACRON
+'h' > &PUA_H
+'j' > &PUA_J &COMB_DIA
+'k' > &RUNE_K
+'l' > &RUNE_L
+'m' > &RUNE_M
+'n' > &RUNE_N
+'r' > &RUNE_R
+'s' > &RUNE_S
+'ş' > &RUNE_S &COMB_DOT
+'t' > &RUNE_T
+'v' > &PUA_V &COMB_DOT
+'y' > &RUNE_Y
+'z' > &PUA_Z &COMB_MACRON_B
+
+c Additional characters
+'w' > &PUA_W &COMB_MACRON
+'x' > &RUNE_S &COMB_MACRON
+'q' > &RUNE_G &COMB_MACRON_B
+
+c Numbers (preserved as-is)
+'0' > '0'
+'1' > '1'
+'2' > '2'
+'3' > '3'
+'4' > '4'
+'5' > '5'
+'6' > '6'
+'7' > '7'
+'8' > '8'
+'9' > '9'
+
+c Punctuation and special characters
+' ' > ' '
+'.' > '.'
+',' > ','
+'!' > '!'
+'?' > '?'
+';' > ';'
+':' > ':'
+'"' > '"'
+"'" > "'"
+'(' > '('
+')' > ')'
+'[' > '['
+']' > ']'
+'{' > '{'
+'}' > '}'
+'/' > '/'
+'\' > '\'
+'|' > '|'
+'@' > '@'
+'#' > '#'
+'$' > '$'
+'%' > '%'
+'^' > '^'
+'&' > '&'
+'*' > '*'
+'+' > '+'
+'=' > '='
+'-' > '-'
+'_' > '_'
+'~' > '~'
+'`' > '`'
+
+c Group for context-sensitive rules
+group 'context' using keys
+
+c Context-sensitive rules for better diacritic placement
+c After vowels, some consonants get different treatment
+'ba' > &RUNE_B &RUNE_A
+'be' > &RUNE_B &RUNE_A &COMB_MACRON
+'bi' > &RUNE_B &RUNE_I &COMB_DOT
+'bo' > &RUNE_B &RUNE_O
+'bu' > &RUNE_B &RUNE_U
+
+c Common Turkish word patterns
+'merhaba' > &RUNE_M &RUNE_A &RUNE_R &PUA_H &RUNE_A &RUNE_B &RUNE_A
+'dünya' > &RUNE_D &COMB_MACRON_B &RUNE_O &COMB_DIA &RUNE_N &RUNE_Y &RUNE_A
+
+c Group for mobile-specific rules
+group 'mobile' using keys
+
+c Mobile-specific single-tap rules
+c Long press for diacritics
+'a' + '1' > &RUNE_A &COMB_MACRON  c e
+'i' + '1' > &RUNE_I &COMB_DOT      c i
+'o' + '1' > &RUNE_O &COMB_DIA      c ö
+'u' + '1' > &RUNE_U &COMB_DIA      c ü
+
+c Mobile gesture rules
+'swipe_up' + 'a' > &RUNE_A &COMB_MACRON
+'swipe_up' + 'i' > &RUNE_I &COMB_DOT
+'swipe_up' + 'o' > &RUNE_O &COMB_DIA
+'swipe_up' + 'u' > &RUNE_U &COMB_DIA
+
+c Group for advanced features
+group 'advanced' using keys
+
+c Auto-completion for common Turkish words
+'merh' + 'tab' > 'merhaba'
+'düny' + 'tab' > 'dünya'
+'gökt' + 'tab' > 'göktürk'
+
+c Shortcuts for common phrases
+'ctrl' + 'g' > 'göktürk'
+'ctrl' + 'y' > 'yeni'
+'ctrl' + 't' > 'türk' 

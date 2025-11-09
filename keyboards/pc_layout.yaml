@@ -1,0 +1,308 @@
+# Yeni Göktürk PC Keyboard Layout
+# Single-key diacritic insertion for Turkish runes
+# Version: 1.0
+# Author: Cüneyt
+# License: MIT
+
+keyboard:
+  name: "Yeni Göktürk PC"
+  version: "1.0"
+  language: "tr"
+  platform: "pc"
+  layout_type: "qwerty"
+  description: "PC keyboard layout for Yeni Göktürk with single-key diacritics"
+
+# Unicode definitions
+unicode:
+  combining:
+    dot: "\u0307"
+    diaeresis: "\u0308"
+    macron: "\u0304"
+    macron_below: "\u0331"
+  
+  pua:
+    f: "\uE001"
+    h: "\uE002"
+    j: "\uE003"
+    v: "\uE004"
+    z: "\uE005"
+    w: "\uE006"
+  
+  runes:
+    a: "\u10C00"
+    e: "\u10C00"  # Same as 'a' with macron
+    ı: "\u10C01"
+    i: "\u10C01"  # Same as 'ı' with dot
+    o: "\u10C03"
+    ö: "\u10C03"  # Same as 'o' with diaeresis
+    u: "\u10C04"
+    ü: "\u10C04"  # Same as 'u' with diaeresis
+    b: "\u10C02"
+    p: "\u10C02"  # Same as 'b' with dot
+    c: "\u10C32"
+    ç: "\u10C32"
+    d: "\u10C13"
+    t: "\u10C13"
+    f: "\uE001"   # PUA
+    g: "\u10C06"
+    ğ: "\u10C06"  # Same as 'g' with macron
+    h: "\uE002"   # PUA
+    j: "\uE003"   # PUA
+    k: "\u10C1A"
+    l: "\u10C0B"
+    m: "\u10C22"
+    n: "\u10C23"
+    r: "\u10C3C"
+    s: "\u10C3D"
+    ş: "\u10C3D"  # Same as 's' with dot
+    v: "\uE004"   # PUA
+    y: "\u10C16"
+    z: "\uE005"   # PUA
+    w: "\uE006"   # PUA
+    x: "\u10C3D"  # Same as 's' with macron
+    q: "\u10C06"  # Same as 'g' with macron below
+
+# Key mappings for single-key diacritic insertion
+key_mappings:
+  # Vowels with automatic diacritics
+  a: "𐰀"
+  e: "𐰀\u0304"  # a with macron
+  ı: "𐰁"
+  i: "𐰁\u0307"  # ı with dot
+  o: "𐰃"
+  ö: "𐰃\u0308"  # o with diaeresis
+  u: "𐰄"
+  ü: "𐰄\u0308"  # u with diaeresis
+  
+  # Consonants with differentiated bases
+  b: "𐰂"
+  p: "𐰂\u0307"  # b with dot
+  c: "𐰲\u0304"  # ç with macron
+  ç: "𐰲"
+  d: "𐰓\u0331"  # t with macron below
+  f: "\uE001\u0307"  # PUA F with dot
+  g: "𐰆"
+  ğ: "𐰆\u0304"  # g with macron
+  h: "\uE002"    # PUA H
+  j: "\uE003\u0308"  # PUA J with diaeresis
+  k: "𐰚"
+  l: "𐰋"
+  m: "𐰢"
+  n: "𐰣"
+  r: "𐰼"
+  s: "𐰽"
+  ş: "𐰽\u0307"  # s with dot
+  t: "𐰓"
+  v: "\uE004\u0307"  # PUA V with dot
+  y: "𐰖"
+  z: "\uE005\u0331"  # PUA Z with macron below
+  
+  # Additional characters
+  w: "\uE006\u0304"  # PUA W with macron
+  x: "𐰽\u0304"      # s with macron
+  q: "𐰆\u0331"      # g with macron below
+
+# Numbers (preserved as-is)
+numbers:
+  0: "0"
+  1: "1"
+  2: "2"
+  3: "3"
+  4: "4"
+  5: "5"
+  6: "6"
+  7: "7"
+  8: "8"
+  9: "9"
+
+# Punctuation and special characters
+punctuation:
+  space: " "
+  period: "."
+  comma: ","
+  exclamation: "!"
+  question: "?"
+  semicolon: ";"
+  colon: ":"
+  quote: '"'
+  apostrophe: "'"
+  parentheses: "()"
+  brackets: "[]"
+  braces: "{}"
+  slash: "/"
+  backslash: "\\"
+  pipe: "|"
+  at: "@"
+  hash: "#"
+  dollar: "$"
+  percent: "%"
+  caret: "^"
+  ampersand: "&"
+  asterisk: "*"
+  plus: "+"
+  equals: "="
+  minus: "-"
+  underscore: "_"
+  tilde: "~"
+  backtick: "`"
+
+# Context-sensitive rules
+context_rules:
+  # Common Turkish word patterns
+  merhaba: "𐰢𐰀𐰼\uE002𐰀𐰂𐰀"
+  dünya: "𐰓\u0331𐰄\u0308𐰣𐰖𐰀"
+  göktürk: "𐰆\u0304𐰚𐰓𐰄\u0308𐰼𐰚"
+  yeni: "𐰖𐰀𐰣𐰁\u0307"
+  türk: "𐰓𐰄\u0308𐰼𐰚"
+  
+  # Vowel-consonant combinations
+  ba: "𐰂𐰀"
+  be: "𐰂𐰀\u0304"
+  bi: "𐰂𐰁\u0307"
+  bo: "𐰂𐰃"
+  bu: "𐰂𐰄"
+  
+  # Consonant-vowel combinations
+  ab: "𐰀𐰂"
+  eb: "𐰀\u0304𐰂"
+  ıb: "𐰁𐰂"
+  ib: "𐰁\u0307𐰂"
+  ob: "𐰃𐰂"
+  öb: "𐰃\u0308𐰂"
+  ub: "𐰄𐰂"
+  üb: "𐰄\u0308𐰂"
+
+# Keyboard shortcuts
+shortcuts:
+  ctrl_g: "göktürk"
+  ctrl_y: "yeni"
+  ctrl_t: "türk"
+  ctrl_m: "merhaba"
+  ctrl_d: "dünya"
+  
+  # Diacritic shortcuts
+  alt_e: "\u0304"  # macron
+  alt_i: "\u0307"  # dot
+  alt_o: "\u0308"  # diaeresis
+  alt_d: "\u0331"  # macron below
+
+# Auto-completion rules
+autocomplete:
+  merh: "merhaba"
+  düny: "dünya"
+  gökt: "göktürk"
+  yen: "yeni"
+  tür: "türk"
+
+# Keyboard layout configuration
+layout:
+  default_layer: "main"
+  layers:
+    main:
+      description: "Main Yeni Göktürk layout"
+      keys:
+        # First row
+        q: "q"
+        w: "w"
+        e: "e"
+        r: "r"
+        t: "t"
+        y: "y"
+        u: "u"
+        ı: "ı"
+        o: "o"
+        ö: "ö"
+        p: "p"
+        ğ: "ğ"
+        ü: "ü"
+        
+        # Second row
+        a: "a"
+        s: "s"
+        d: "d"
+        f: "f"
+        g: "g"
+        h: "h"
+        j: "j"
+        k: "k"
+        l: "l"
+        ş: "ş"
+        i: "i"
+        
+        # Third row
+        z: "z"
+        x: "x"
+        c: "c"
+        v: "v"
+        b: "b"
+        n: "n"
+        m: "m"
+        ç: "ç"
+        
+        # Numbers row
+        1: "1"
+        2: "2"
+        3: "3"
+        4: "4"
+        5: "5"
+        6: "6"
+        7: "7"
+        8: "8"
+        9: "9"
+        0: "0"
+        
+    shift:
+      description: "Shift layer for capitals"
+      keys:
+        # Same as main but with capital letters
+        a: "A"
+        e: "E"
+        ı: "I"
+        i: "I"
+        o: "O"
+        ö: "Ö"
+        u: "U"
+        ü: "Ü"
+        # ... (all other keys capitalized)
+        
+    alt:
+      description: "Alt layer for diacritics"
+      keys:
+        # Direct diacritic insertion
+        e: "\u0304"  # macron
+        i: "\u0307"  # dot
+        o: "\u0308"  # diaeresis
+        d: "\u0331"  # macron below
+
+# Installation instructions
+installation:
+  platform: "pc"
+  method: "keyman"
+  file: "yeni-gokturk.kmn"
+  instructions:
+    - "Download Keyman Desktop"
+    - "Install the yeni-gokturk.kmn file"
+    - "Enable the keyboard in Keyman"
+    - "Switch to Yeni Göktürk layout"
+  
+  alternative_methods:
+    - "Windows: Use Microsoft Keyboard Layout Creator"
+    - "macOS: Use Ukelele"
+    - "Linux: Use xkb or fcitx"
+
+# Usage instructions
+usage:
+  basic:
+    - "Type Latin Turkish letters normally"
+    - "Diacritics are inserted automatically"
+    - "Use Alt+letter for direct diacritic insertion"
+  
+  advanced:
+    - "Use Ctrl+shortcuts for common words"
+    - "Auto-completion with Tab key"
+    - "Context-sensitive rules for better placement"
+  
+  troubleshooting:
+    - "Ensure Unicode support is enabled"
+    - "Check font support for PUA characters"
+    - "Verify Keyman is running properly" 

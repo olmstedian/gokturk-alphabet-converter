@@ -1,0 +1,348 @@
+# OpenType Feature Definitions for Yeni Göktürk Font
+# Version: 1.0
+# Author: Cüneyt
+# License: OFL
+
+# Language system
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem trk dflt;
+
+# Mark positioning for diacritic alignment
+feature mark {
+    # Mark positioning for combining diacritics
+    # Dot above (U+0307)
+    markClass <dot_above> <anchor 0 200> @TOP_MARKS;
+    
+    # Diaeresis (U+0308)
+    markClass <diaeresis> <anchor 0 180> @TOP_MARKS;
+    
+    # Macron (U+0304)
+    markClass <macron> <anchor 0 150> @TOP_MARKS;
+    
+    # Macron below (U+0331)
+    markClass <macron_below> <anchor 0 -50> @BOTTOM_MARKS;
+    
+    # Low line (U+0332)
+    markClass <low_line> <anchor 0 -80> @BOTTOM_MARKS;
+    
+    # Position marks relative to base characters
+    pos base <a e ı i o ö u ü b p c ç d t g ğ k l m n r s ş y z f h j v w x q> mark @TOP_MARKS;
+    pos base <a e ı i o ö u ü b p c ç d t g ğ k l m n r s ş y z f h j v w x q> mark @BOTTOM_MARKS;
+} mark;
+
+# Mark to mark positioning
+feature mkmk {
+    # Allow multiple combining marks
+    pos mark @TOP_MARKS mark @TOP_MARKS;
+    pos mark @BOTTOM_MARKS mark @BOTTOM_MARKS;
+} mkmk;
+
+# Kerning for better spacing
+feature kern {
+    # Vowel-consonant kerning
+    pos <a> <b> -20;
+    pos <a> <p> -20;
+    pos <a> <c> -15;
+    pos <a> <ç> -15;
+    pos <a> <d> -25;
+    pos <a> <t> -25;
+    pos <a> <f> -20;
+    pos <a> <g> -20;
+    pos <a> <ğ> -20;
+    pos <a> <h> -15;
+    pos <a> <j> -15;
+    pos <a> <k> -20;
+    pos <a> <l> -15;
+    pos <a> <m> -20;
+    pos <a> <n> -20;
+    pos <a> <r> -15;
+    pos <a> <s> -15;
+    pos <a> <ş> -15;
+    pos <a> <v> -20;
+    pos <a> <y> -15;
+    pos <a> <z> -20;
+    pos <a> <w> -20;
+    pos <a> <x> -15;
+    pos <a> <q> -20;
+    
+    # Similar kerning for other vowels
+    pos <e ı i o ö u ü> <b p c ç d t f g ğ h j k l m n r s ş v y z w x q> -20;
+    
+    # Consonant-vowel kerning
+    pos <b p c ç d t f g ğ h j k l m n r s ş v y z w x q> <a e ı i o ö u ü> -15;
+    
+    # PUA character kerning
+    pos <PUA_F PUA_H PUA_J PUA_V PUA_Z PUA_W> <a e ı i o ö u ü> -15;
+    pos <a e ı i o ö u ü> <PUA_F PUA_H PUA_J PUA_V PUA_Z PUA_W> -20;
+} kern;
+
+# Ligatures for common combinations
+feature liga {
+    # Common Turkish word ligatures
+    sub <m> <e> <r> <h> <a> <b> <a> by <merhaba_lig>;
+    sub <d> <ü> <n> <y> <a> by <dunya_lig>;
+    sub <g> <ö> <k> <t> <ü> <r> <k> by <gokturk_lig>;
+    sub <y> <e> <n> <i> by <yeni_lig>;
+    sub <t> <ü> <r> <k> by <turk_lig>;
+    
+    # Vowel-consonant ligatures
+    sub <a> <b> by <ab_lig>;
+    sub <e> <b> by <eb_lig>;
+    sub <ı> <b> by <ib_lig>;
+    sub <i> <b> by <ib_lig>;
+    sub <o> <b> by <ob_lig>;
+    sub <ö> <b> by <ob_lig>;
+    sub <u> <b> by <ub_lig>;
+    sub <ü> <b> by <ub_lig>;
+} liga;
+
+# Required ligatures
+feature rlig {
+    # Required combinations for proper rendering
+    sub <a> <macron> by <a_macron>;
+    sub <ı> <dot> by <i_dot>;
+    sub <o> <diaeresis> by <o_diaeresis>;
+    sub <u> <diaeresis> by <u_diaeresis>;
+    sub <b> <dot> by <p_dot>;
+    sub <s> <dot> by <s_dot>;
+    sub <g> <macron> by <g_macron>;
+    sub <t> <macron_below> by <d_macron_below>;
+    sub <s> <macron> by <x_macron>;
+    sub <g> <macron_below> by <q_macron_below>;
+} rlig;
+
+# Contextual alternates
+feature calt {
+    # Context-sensitive glyph substitutions
+    # Different forms based on surrounding characters
+    sub <a> <b> <a> by <a_contextual>;
+    sub <e> <b> <e> by <e_contextual>;
+    sub <ı> <b> <ı> by <i_contextual>;
+    sub <i> <b> <i> by <i_contextual>;
+    sub <o> <b> <o> by <o_contextual>;
+    sub <ö> <b> <ö> by <o_contextual>;
+    sub <u> <b> <u> by <u_contextual>;
+    sub <ü> <b> <ü> by <u_contextual>;
+} calt;
+
+# Localized forms
+feature locl {
+    # Turkish-specific forms
+    language TRK;
+    sub <c> by <c_turkish>;
+    sub <ç> by <c_turkish>;
+    sub <g> by <g_turkish>;
+    sub <ğ> by <g_turkish>;
+    sub <ı> by <i_turkish>;
+    sub <i> by <i_turkish>;
+    sub <ö> by <o_turkish>;
+    sub <ş> by <s_turkish>;
+    sub <ü> by <u_turkish>;
+} locl;
+
+# Stylistic alternates
+feature salt {
+    # Alternative glyph forms
+    sub <a> by <a_alt>;
+    sub <e> by <e_alt>;
+    sub <ı> by <i_alt>;
+    sub <i> by <i_alt>;
+    sub <o> by <o_alt>;
+    sub <ö> by <o_alt>;
+    sub <u> by <u_alt>;
+    sub <ü> by <u_alt>;
+    sub <b> by <b_alt>;
+    sub <p> by <p_alt>;
+    sub <c> by <c_alt>;
+    sub <ç> by <c_alt>;
+    sub <d> by <d_alt>;
+    sub <t> by <t_alt>;
+    sub <f> by <f_alt>;
+    sub <g> by <g_alt>;
+    sub <ğ> by <g_alt>;
+    sub <h> by <h_alt>;
+    sub <j> by <j_alt>;
+    sub <k> by <k_alt>;
+    sub <l> by <l_alt>;
+    sub <m> by <m_alt>;
+    sub <n> by <n_alt>;
+    sub <r> by <r_alt>;
+    sub <s> by <s_alt>;
+    sub <ş> by <s_alt>;
+    sub <v> by <v_alt>;
+    sub <y> by <y_alt>;
+    sub <z> by <z_alt>;
+    sub <w> by <w_alt>;
+    sub <x> by <x_alt>;
+    sub <q> by <q_alt>;
+} salt;
+
+# Stylistic Set 1 - Historical forms
+feature ss01 {
+    # Historical Göktürk forms
+    sub <a> by <a_historical>;
+    sub <e> by <e_historical>;
+    sub <ı> by <i_historical>;
+    sub <i> by <i_historical>;
+    sub <o> by <o_historical>;
+    sub <ö> by <o_historical>;
+    sub <u> by <u_historical>;
+    sub <ü> by <u_historical>;
+    sub <b> by <b_historical>;
+    sub <p> by <p_historical>;
+    sub <c> by <c_historical>;
+    sub <ç> by <c_historical>;
+    sub <d> by <d_historical>;
+    sub <t> by <t_historical>;
+    sub <f> by <f_historical>;
+    sub <g> by <g_historical>;
+    sub <ğ> by <g_historical>;
+    sub <h> by <h_historical>;
+    sub <j> by <j_historical>;
+    sub <k> by <k_historical>;
+    sub <l> by <l_historical>;
+    sub <m> by <m_historical>;
+    sub <n> by <n_historical>;
+    sub <r> by <r_historical>;
+    sub <s> by <s_historical>;
+    sub <ş> by <s_historical>;
+    sub <v> by <v_historical>;
+    sub <y> by <y_historical>;
+    sub <z> by <z_historical>;
+    sub <w> by <w_historical>;
+    sub <x> by <x_historical>;
+    sub <q> by <q_historical>;
+} ss01;
+
+# Stylistic Set 2 - Modern forms
+feature ss02 {
+    # Modern simplified forms
+    sub <a> by <a_modern>;
+    sub <e> by <e_modern>;
+    sub <ı> by <i_modern>;
+    sub <i> by <i_modern>;
+    sub <o> by <o_modern>;
+    sub <ö> by <o_modern>;
+    sub <u> by <u_modern>;
+    sub <ü> by <u_modern>;
+    sub <b> by <b_modern>;
+    sub <p> by <p_modern>;
+    sub <c> by <c_modern>;
+    sub <ç> by <c_modern>;
+    sub <d> by <d_modern>;
+    sub <t> by <t_modern>;
+    sub <f> by <f_modern>;
+    sub <g> by <g_modern>;
+    sub <ğ> by <g_modern>;
+    sub <h> by <h_modern>;
+    sub <j> by <j_modern>;
+    sub <k> by <k_modern>;
+    sub <l> by <l_modern>;
+    sub <m> by <m_modern>;
+    sub <n> by <n_modern>;
+    sub <r> by <r_modern>;
+    sub <s> by <s_modern>;
+    sub <ş> by <s_modern>;
+    sub <v> by <v_modern>;
+    sub <y> by <y_modern>;
+    sub <z> by <z_modern>;
+    sub <w> by <w_modern>;
+    sub <x> by <x_modern>;
+    sub <q> by <q_modern>;
+} ss02;
+
+# PUA support
+feature pua {
+    # Private Use Area character support
+    sub <PUA_F> by <f_pua>;
+    sub <PUA_H> by <h_pua>;
+    sub <PUA_J> by <j_pua>;
+    sub <PUA_V> by <v_pua>;
+    sub <PUA_Z> by <z_pua>;
+    sub <PUA_W> by <w_pua>;
+} pua;
+
+# Stylistic swashes
+feature swsh {
+    # Decorative swash forms
+    sub <a> by <a_swash>;
+    sub <e> by <e_swash>;
+    sub <ı> by <i_swash>;
+    sub <i> by <i_swash>;
+    sub <o> by <o_swash>;
+    sub <ö> by <o_swash>;
+    sub <u> by <u_swash>;
+    sub <ü> by <u_swash>;
+    sub <b> by <b_swash>;
+    sub <p> by <p_swash>;
+    sub <c> by <c_swash>;
+    sub <ç> by <c_swash>;
+    sub <d> by <d_swash>;
+    sub <t> by <t_swash>;
+    sub <f> by <f_swash>;
+    sub <g> by <g_swash>;
+    sub <ğ> by <g_swash>;
+    sub <h> by <h_swash>;
+    sub <j> by <j_swash>;
+    sub <k> by <k_swash>;
+    sub <l> by <l_swash>;
+    sub <m> by <m_swash>;
+    sub <n> by <n_swash>;
+    sub <r> by <r_swash>;
+    sub <s> by <s_swash>;
+    sub <ş> by <s_swash>;
+    sub <v> by <v_swash>;
+    sub <y> by <y_swash>;
+    sub <z> by <z_swash>;
+    sub <w> by <w_swash>;
+    sub <x> by <x_swash>;
+    sub <q> by <q_swash>;
+} swsh;
+
+# Ornaments
+feature ornm {
+    # Decorative ornaments
+    sub <ornament_1> by <ornament_1_glyph>;
+    sub <ornament_2> by <ornament_2_glyph>;
+    sub <ornament_3> by <ornament_3_glyph>;
+    sub <ornament_4> by <ornament_4_glyph>;
+    sub <ornament_5> by <ornament_5_glyph>;
+} ornm;
+
+# Historical forms
+feature hist {
+    # Historical character forms
+    sub <a> by <a_historical>;
+    sub <e> by <e_historical>;
+    sub <ı> by <i_historical>;
+    sub <i> by <i_historical>;
+    sub <o> by <o_historical>;
+    sub <ö> by <o_historical>;
+    sub <u> by <u_historical>;
+    sub <ü> by <u_historical>;
+    sub <b> by <b_historical>;
+    sub <p> by <p_historical>;
+    sub <c> by <c_historical>;
+    sub <ç> by <c_historical>;
+    sub <d> by <d_historical>;
+    sub <t> by <t_historical>;
+    sub <f> by <f_historical>;
+    sub <g> by <g_historical>;
+    sub <ğ> by <g_historical>;
+    sub <h> by <h_historical>;
+    sub <j> by <j_historical>;
+    sub <k> by <k_historical>;
+    sub <l> by <l_historical>;
+    sub <m> by <m_historical>;
+    sub <n> by <n_historical>;
+    sub <r> by <r_historical>;
+    sub <s> by <s_historical>;
+    sub <ş> by <s_historical>;
+    sub <v> by <v_historical>;
+    sub <y> by <y_historical>;
+    sub <z> by <z_historical>;
+    sub <w> by <w_historical>;
+    sub <x> by <x_historical>;
+    sub <q> by <q_historical>;
+} hist; 
