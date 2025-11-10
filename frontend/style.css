@@ -846,6 +846,12 @@ footer {
     font-size: 0.9rem;
 }
 
+.bmc-button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
     .container {
